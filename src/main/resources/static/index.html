@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#12634c">
+<title>转角集市 · 校园二手交易平台</title>
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="/brand.svg">
+<script defer src="/axios.min.js"></script>
+<script defer src="/app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<button class="brand" data-go="market"><img src="/brand.svg" alt="">转角集市</button>
+<nav><button data-go="market">逛集市</button><button data-go="mine">我的发布</button><button data-go="stars">我的收藏</button><button data-go="trades">我的订单</button></nav>
+<div class="actions"><button class="primary" data-action="publish">＋ 发布闲置</button><button id="account" data-action="account">登录</button></div>
+</div></header>
+<main class="wrap">
+<section id="hero"><div class="hero-copy">
+<div class="label"><i></i> 校园二手交易平台</div>
+<h1>闲置再出发，好物转个家</h1>
+<form id="search"><svg class="icon" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input aria-label="搜索闲置" type="search" maxlength="60" placeholder="搜一搜教材、耳机、台灯…" id="query"><button class="primary">搜索</button></form>
+</div></section>
+<section class="heading"><h2 id="heading">新鲜上架</h2><div id="filters"></div>
+<select id="sort" aria-label="排序"><option value="new">最新发布</option><option value="low">价格从低到高</option><option value="high">价格从高到低</option></select></section>
+<section id="grid" aria-live="polite"></section>
+<footer>转角集市 · 校内面交，请当面验货后再确认收货</footer>
+</main>
+<dialog><div id="content"></div></dialog><div id="toast" role="status" hidden></div>
+</body></html>

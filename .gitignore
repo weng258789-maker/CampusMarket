@@ -1,0 +1,9 @@
+/target/
+/data/
+/campus-market.jar
+*.log
+.env
+.env.*
+.idea/
+.vscode/
+*.iml
